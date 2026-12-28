@@ -3,7 +3,7 @@
    HTTP cache), falling back to the cached copy only when offline; static
    assets are served cache-first. The cache name carries the app version so a
    new build replaces the old cache on install. */
-var CACHE = "schedule-app-2026.09.02.2";
+var CACHE = "schedule-app-2026.12.28.1";
 var ASSETS = [
   "./",
   "./index.html",
